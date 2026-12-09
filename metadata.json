@@ -1,0 +1,8 @@
+{
+  "name": "Voltwheels Battery",
+  "description": "Monitor automotriz en tiempo real para BMS inteligente Daly mediante BLE para cliente",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

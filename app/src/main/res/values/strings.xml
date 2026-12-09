@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Voltwheels Battery</string>
+
+    <!-- Connection Controls & States -->
+    <string name="btn_connect_battery">Conectar batería</string>
+    <string name="btn_disconnect">Desconectar</string>
+    <string name="status_disconnected">Sin conexión</string>
+    <string name="status_connecting">Conectando…</string>
+    <string name="status_preparing">Preparando…</string>
+    <string name="status_connected">Conectado</string>
+
+    <!-- Battery Monitor -->
+    <string name="label_battery">BATERÍA</string>
+    <string name="label_voltage">Voltaje</string>
+    <string name="label_current">Corriente</string>
+    <string name="label_power">Potencia</string>
+    <string name="label_temperature">Temperatura</string>
+    <string name="current_charging">Cargando</string>
+    <string name="current_consuming">Consumo</string>
+    <string name="current_idle">Sin consumo</string>
+    <string name="state_charging">Cargando</string>
+    <string name="state_in_use">En uso</string>
+    <string name="state_standby">En reposo</string>
+    <string name="state_waiting_connection">Conecta tu batería para monitorear</string>
+    <string name="temp_normal">Normal</string>
+    <string name="temp_warm">Cálida</string>
+    <string name="temp_hot">Alta</string>
+    <string name="temp_cold">Fría</string>
+
+    <!-- Energy Controls (Charge & Discharge) -->
+    <string name="section_energy_controls">Control de energía</string>
+    <string name="control_charge_title">Carga</string>
+    <string name="control_charge_on_desc">Lista para recibir carga</string>
+    <string name="control_charge_off_desc">Carga bloqueada</string>
+    <string name="control_discharge_title">Descarga</string>
+    <string name="control_discharge_on_desc">Salida de energía activa</string>
+    <string name="control_discharge_off_desc">Salida de energía apagada</string>
+    <string name="switch_state_on">Encendida</string>
+    <string name="switch_state_off">Apagada</string>
+    <string name="controls_disconnected_hint">Conecta tu batería para encender o apagar la carga y la descarga.</string>
+
+    <!-- Bluetooth Scanner Sheet -->
+    <string name="scanner_title">Buscar batería</string>
+    <string name="scanner_devices_found">Dispositivos cercanos (%1$d)</string>
+    <string name="scanner_rescan">Buscar</string>
+    <string name="scanner_stop">Detener</string>
+    <string name="scanner_scanning">Buscando dispositivos Bluetooth cercanos…</string>
+    <string name="scanner_empty">No se encontraron dispositivos con nombre cerca. Verifica que tu batería esté encendida y cerca.</string>
+    <string name="scanner_bt_disabled">Activa el Bluetooth de tu teléfono para buscar tu batería.</string>
+    <string name="scanner_bt_unsupported">Este teléfono no es compatible con Bluetooth de baja energía.</string>
+    <string name="scanner_permission_needed">Permite el acceso a Bluetooth para encontrar y conectar tu batería.</string>
+    <string name="scanner_grant_permission">Permitir Bluetooth</string>
+    <string name="scanner_connect">Conectar</string>
+
+    <!-- Accessibility / Content Descriptions -->
+    <string name="cd_app_logo">Logo VoltWheels</string>
+    <string name="cd_bluetooth">Bluetooth</string>
+    <string name="cd_close">Cerrar</string>
+    <string name="cd_charge_switch">Interruptor de carga</string>
+    <string name="cd_discharge_switch">Interruptor de descarga</string>
+</resources>
